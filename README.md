@@ -104,7 +104,7 @@ This runs on a 2.8" ESP32 display board of the **CYD family** — the pinout mat
 
 ```bash
 pip install esptool
-esptool --chip esp32 --baud 460800 write_flash 0x0 cyd-resource-monitor-esp32dev-factory.bin
+esptool --chip esp32 --baud 460800 --before no-reset write_flash 0x0 cyd-resource-monitor-esp32dev-factory.bin
 ```
 
 If the colours come out inverted (dark UI shows light), use `cyd-resource-monitor-cyd-noinvert-factory.bin` instead —
