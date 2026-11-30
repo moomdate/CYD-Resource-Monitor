@@ -104,7 +104,7 @@ JSON หนึ่งอ็อบเจกต์ต่อหนึ่งบรร
 
 ```bash
 pip install esptool
-esptool --chip esp32 --baud 460800 write_flash 0x0 cyd-resource-monitor-esp32dev-factory.bin
+esptool --chip esp32 --baud 460800 --before no-reset write_flash 0x0 cyd-resource-monitor-esp32dev-factory.bin
 ```
 
 ถ้าสีกลับ (หน้าจอที่ควรมืดกลายเป็นสว่าง) ให้ใช้ `cyd-resource-monitor-cyd-noinvert-factory.bin` แทน เพราะจอ CYD มี 2 แบบ
